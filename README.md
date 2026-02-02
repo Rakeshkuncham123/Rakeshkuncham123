@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Strong proficiency in Java, with good knowledge of Python, JavaScript, and PHP<br><br>Experience in Full-Stack Web Development using React, HTML, CSS, JSP, JDBC, and MySQL<br><br>Solid understanding of Data Structures & Algorithms, OOPs, DBMS, and Operating Systems<br><br>Practical exposure to Artificial Intelligence, including search algorithms, logic programming, and basic neural networks<br><br>Projects such as Library Management System (Java + JDBC + MySQL) and Face Emotion Detection System (Machine Learning)<br><br>The tone should be confident, concise, and placement-oriented, suitable for product-based companies and software engineering roles.<br><br>Include the following sections using GitHub-friendly Markdown and relevant emojis:<br><br>Short professional introduction<br><br>Technical skills / tech stack<br><br>Project highlights<br><br>Current learning focus and career goals<br><br>Open-to-collaboration / contact note<br><br>Keep the content impactful, well-structured, and visually appealing without unnecessary fluff.
+Strong proficiency in Java, with good knowledge of Python, JavaScript, and PHP<br><br>Experience in Full-Stack Web Development using React, HTML, CSS, JSP, JDBC, and MySQL<br><br>Solid understanding of Data Structures & Algorithms, OOPs, DBMS, and Operating Systems<br><br>
 
 
 ## 🌐 Socials:
